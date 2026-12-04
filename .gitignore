@@ -1,0 +1,10 @@
+node_modules/
+dist/
+out/
+public/se/_test_*
+editor/*_v1.*
+src/templates/
+src/sample_*.js
+src/fx.jsx
+tools/make_samples.mjs
+.DS_Store
