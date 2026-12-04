@@ -2,7 +2,7 @@ import React from 'react';
 import {Img, staticFile, useCurrentFrame, useVideoConfig, random} from 'remotion';
 import {useAudioData, visualizeAudio} from '@remotion/media-utils';
 
-export const CHARA_SETS = {hanako: 'はなこ（黄色いパーカー）', sumire: 'すみれ（くすみピンク）'};
+export const CHARA_SETS = {hanako: 'はなこ（切り絵・黄色いパーカー）', sumire: 'すみれ（切り絵・ジャンパースカート）'};
 export const EXPRESSIONS = {normal: 'ふつう', smile: '笑顔', surprise: 'おどろき', trouble: 'こまる', think: 'かんがえる'};
 const EXPR_KEYS = ['normal', 'smile', 'surprise', 'trouble', 'think', 'mouth_half', 'mouth_open', 'blink'];
 export const CHARA_FILES = EXPR_KEYS;

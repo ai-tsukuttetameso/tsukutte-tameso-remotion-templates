@@ -78,7 +78,7 @@ footer{margin-top:6px}
 .tcard{font:inherit;color:var(--fg);background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:6px;cursor:pointer;display:grid;gap:4px;text-align:left}
 .tcard:hover{border-color:var(--ac)} .tcard img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px} .tcard span{font-size:13px;font-weight:700}
 .exprs .face{width:72px;height:72px;overflow:hidden;border-radius:8px;background:var(--soft);display:block}
-.exprs .face img{width:150px;max-width:none;height:auto;margin:-2px 0 0 -39px;display:block}
+.exprs .face img{width:168px;max-width:none;height:auto;margin:-52px 0 0 -48px;display:block}
 .sets{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .setcard{border:2px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:6px;background:var(--bg)}
 .setcard small{color:var(--mut)}
